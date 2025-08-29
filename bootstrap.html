@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bootstrap Section</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <style>
+    body { background-color: #f4f4f4; font-family: Arial, sans-serif; }
+    .content { background: #fff; padding: 25px; margin-top: 20px; border-radius: 10px; }
+    h2, h3 { color: #333; }
+    pre { background: #eee; padding: 10px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">My ePortfolio</a>
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link active" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="container">
+    <div class="content">
+      <h2>What is Bootstrap?</h2>
+      <p>
+        Bootstrap is a popular front-end framework designed to simplify the development of responsive and modern websites. 
+        It provides developers with a consistent set of tools, including a responsive grid system, reusable components, and 
+        pre-designed styles. This allows websites to adapt seamlessly to different screen sizes such as mobile phones, 
+        tablets, and desktops without requiring large amounts of custom CSS. 
+        Bootstrap enhances productivity by ensuring visual consistency, saving time, and supporting mobile-first design principles.
+      </p>
+
+      <h2>Bootstrap Classes and Components</h2>
+      <ul>
+        <li><strong>Grid System:</strong> Uses rows and columns (<code>row</code>, <code>col</code>) to create responsive layouts.</li>
+        <li><strong>Containers:</strong> (<code>container</code>, <code>container-fluid</code>) help align content properly.</li>
+        <li><strong>Buttons:</strong> Ready-to-use button styles like <code>btn</code>, <code>btn-primary</code>, <code>btn-dark</code>.</li>
+        <li><strong>Cards:</strong> Pre-styled boxes for images, text, and links.</li>
+        <li><strong>Navigation Bars:</strong> Easy-to-customize menus and headers.</li>
+        <li><strong>Forms:</strong> Predefined input styles, labels, and validation features.</li>
+        <li><strong>Modals:</strong> Pop-up sections for displaying content without leaving the page.</li>
+      </ul>
+
+      <h2>Why Bootstrap Makes Development Faster and Responsive</h2>
+      <p>
+        Bootstrap accelerates development by providing pre-built CSS and JavaScript components that can be directly applied to web projects. 
+        Instead of writing extensive code from scratch, developers can use Bootstrap classes to instantly style elements such as buttons, forms, and layouts. 
+        Its responsive grid system automatically adjusts content across different screen sizes, eliminating the need for manual media queries. 
+        As a result, developers save significant time while maintaining a professional, mobile-first design approach.
+      </p>
+      <!-- Explanation of Demo Bootstrap -->
+      <h2 class="mt-4">Explanation of Bootstrap Used</h2>
+      <h4>1. Grid System</h4>
+      <p>The <code>.row</code> and <code>.col-md-4</code> classes create a responsive layout. This ensures that the three sections (About, Projects, Contact) adjust neatly across different screen sizes.
+      </p>
+<h4>2. Card Component</h4>
+<p>
+  The <code>.card</code> class provides a ready-made design structure with padding, borders, and shadow. 
+  It helps present information in a professional and organized way without writing custom CSS.
+</p>
+
+<h4>3. Buttons</h4>
+<p>
+  The <code>.btn</code> and <code>.btn-outline-dark</code> classes style the contact email link as a button. 
+  This makes it both functional and visually clear to the user.
+</p>
+
+<h4>4. Modal</h4>
+<p>
+  The <code>.modal</code> component allows the demo to pop up on the same page. 
+  This improves navigation by letting users view content without scrolling away from the main explanation.
+</p>
+
+
+      <h2>Demo</h2>
+      <p>Click the button below to view a responsive portfolio layout built with Bootstrap.</p>
+      <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#demoModal">Open Demo</button>
+
+      <div class="modal fade" id="demoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title">Bootstrap Demo</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+              <div class="container">
+                <div class="row">
+                  <!-- About Section -->
+                  <div class="col-md-4">
+                    <div class="card mb-3">
+                      <img src="cherry-blossom.jpg" class="card-img-top" alt="Cherry Blossom">
+                      <div class="card-body">
+                        <h5 class="card-title">Cherry Blossom Tree</h5>
+                        <p class="card-text">Cherry blossom trees are ornamental trees from the Prunus genus, known for their beautiful pink or white spring flowers and symbolic meaning of life's fleeting nature.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <div class="card mb-3 text-center">
+                    <div class="card-body">
+                      <h5 class="card-title">Contact</h5>
+                      <p class="card-text mb-1">You can reach me at:</p>
+                      <a href="mailto:sapakshya@gmail.com" class="btn btn-outline-dark btn-sm">sapakshya@gmail.com</a>
+                    </div>
+                  </div>
+                </div>
+
+                </div>
+              </div>
+              <h6>Code Snippet:</h6>
+                <pre><code>&lt;div class="row"&gt; 
+                 &lt;div class="col-md-4"&gt;
+                 &lt;div class="card"&gt;
+                  &lt;img src="cherry-blossom.jpg" class="card-img-top" alt="Cherry Blossom"&gt;
+                  &lt;div class="card-body"&gt;
+                  &lt;h5 class="card-title"&gt;Cherry Blossom Tree&lt;/h5&gt;
+                  &lt;/div&gt;
+                  &lt;/div&gt;
+                  &lt;/div&gt;
+                  &lt;/div&gt;
+                </code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p> Sapakshya Shrestha | Web Development ePortfolio</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
